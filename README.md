@@ -50,7 +50,7 @@ Open the index.html file in your preferred web browser.
 
 Visit the repository:
 
-Sis-Website2 on GitHub
+sis1105.github.io/Sis-Website2/
 
 ## 📂 Project Structure
 
